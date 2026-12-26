@@ -1,4 +1,6 @@
-# Q版表情贴纸（32张 · 透明底 PNG）
+# Q版表情贴纸（透明底 PNG）
+
+## 抠图表情（32张）
 
 800×800 正方形画布，透明背景，保留原图文字与装饰元素。
 
@@ -36,3 +38,25 @@
 | 30 | ![来去如风](stickers/30.png) | 来去如风 |
 | 31 | ![闪亮](stickers/31.png) | 闪亮 |
 | 32 | ![哼](stickers/32.png) | 哼 |
+
+## 原表情（17张，复制自 mind-stickers）
+
+| 编号 | 预览 |
+|---|---|
+| 01 | ![](original/01.png) |
+| 02 | ![](original/02.png) |
+| 03 | ![](original/03.png) |
+| 04 | ![](original/04.png) |
+| 05 | ![](original/05.png) |
+| 06 | ![](original/06.png) |
+| 07 | ![](original/07.png) |
+| 08 | ![](original/08.png) |
+| 09 | ![](original/09.png) |
+| 10 | ![](original/10.png) |
+| 11 | ![](original/11.png) |
+| 12 | ![](original/12.png) |
+| 13 | ![](original/13.png) |
+| 14 | ![](original/14.png) |
+| 15 | ![](original/15.png) |
+| 16 | ![](original/16.png) |
+| 17 | ![](original/17.png) |
